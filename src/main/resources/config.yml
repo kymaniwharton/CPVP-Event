@@ -1,0 +1,97 @@
+# CPVPEvent Configuration
+
+messages:
+  prefix: "&8[&b&lCPVP&f&lEvent&8] &r"
+  event-started: "&aAn event has started! Use &e/event join &ato participate!"
+  event-stopped: "&cThe event has been stopped."
+  event-already-running: "&cAn event is already running!"
+  no-event-running: "&cThere is no event currently running."
+  joined-event: "&aYou have joined the event!"
+  left-event: "&eYou have left the event."
+  already-joined: "&cYou are already in the event!"
+  not-in-event: "&cYou are not in the event."
+  kit-given: "&aYour kit has been given!"
+  rekitted: "&aYou have been rekitted!"
+  rekit-cooldown: "&cYou must wait &e{time}s &cbefore rekitting again."
+  spectate-joined: "&7You are now spectating the event."
+  spectate-left: "&7You have left spectator mode."
+  team-assigned: "&aYou have been assigned to team &e{team}&a!"
+  teams-reset: "&eTeams have been reset."
+  arena-set: "&aArena spawn &e{id} &ahas been set!"
+  kitroom-set: "&aKit room location has been set!"
+  no-permission: "&cYou do not have permission to do that."
+  player-only: "&cThis command can only be used by players."
+  worldborder-shrinking: "&eThe world border is shrinking! &7({time} minutes to close)"
+  event-countdown: "&eEvent starting in &b{time} &eseconds..."
+  player-eliminated: "&c{player} &7has been eliminated! &e({alive} remaining)"
+  player-killed: "&c{killer} &7eliminated &c{victim}&7!"
+  winner: "&6&l{player} &e&lhas won the event! &7({kills} kills)"
+  no-arena: "&cNo arena has been set! Use /event setarena 1 first."
+  no-kitroom: "&cNo kit room location set! Use /event setkitroom first."
+
+event:
+  countdown-seconds: 10
+  rekit-cooldown-seconds: 30
+  max-players: 50
+  min-players: 2
+  allow-spectators: true
+  teleport-on-join: true
+  teleport-on-leave: true
+  restore-inventory-on-leave: true
+  keep-scores-between-events: false
+  announce-kills: true
+  announce-in-chat: true
+  announce-titles: true
+
+teams:
+  enabled: true
+  max-teams: 4
+  team-names:
+    - "&cRed"
+    - "&9Blue"
+    - "&aGreen"
+    - "&eYellow"
+  team-colors:
+    - "RED"
+    - "BLUE"
+    - "GREEN"
+    - "YELLOW"
+
+kit:
+  # Items defined here are the default Crystal PvP kit
+  # Players can also grab items from the kit room
+  auto-armor: true
+  keep-hotbar-layout: true
+
+gui:
+  title: "&8[&b&lCPVP&f&lEvent&8]"
+  rows: 6
+
+scoreboard:
+  enabled: true
+  title: "&b&lCPVP &f&lEvent"
+  update-interval-ticks: 20
+
+# Arena spawn locations (set in-game with /event setarena <id>)
+arenas: {}
+
+# Kit room location (set in-game with /event setkitroom)
+kit-room: null
+
+# Lobby spawn (set in-game with /event setlobby)
+lobby: null
+
+# World Border settings
+worldborder:
+  # World the border applies to (auto-set when event starts based on arena world)
+  world: "world"
+  # X and Z center of the border (set with /event setwb center)
+  center-x: 0.0
+  center-z: 0.0
+  # Border size when event starts (diameter in blocks)
+  initial-size: 300.0
+  # Border size it shrinks to by the end
+  final-size: 50.0
+  # How long the shrink takes in seconds (300 = 5 minutes)
+  shrink-duration-seconds: 300
+

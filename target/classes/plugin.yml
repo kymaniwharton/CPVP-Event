@@ -1,0 +1,30 @@
+name: CPVPEvent
+version: '1.0.0'
+main: dev.cpvpevent.CPVPEventPlugin
+api-version: '1.21'
+description: Crystal PvP Event Plugin
+authors: [ CPVPEvent ]
+softdepend: [ PlaceholderAPI ]
+
+commands:
+  event:
+    description: Main event command
+    usage: /event <start|stop|join|leave|rekit|spectate|teams|gui|status|setarena|setkitroom>
+    aliases: [e]
+  eventstatus:
+    description: View current event status
+    usage: /eventstatus
+
+permissions:
+  cpvpevent.admin:
+    description: Full admin access to CPVPEvent
+    default: op
+  cpvpevent.host:
+    description: Host/manage events
+    default: op
+  cpvpevent.player:
+    description: Join events as a player
+    default: true
+  cpvpevent.spectate:
+    description: Spectate events
+    default: true
